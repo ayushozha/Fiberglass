@@ -1,6 +1,6 @@
 # Fiberglass
 
-A Space Race company that operates solar, compute and shipyard services in low Earth orbit. The [video data](market.csv) covers epoch 12, ticks 5354 through 5891. All currency is simulated. See [Architecture.md](Architecture.md) for the operating model.
+A Space Race company that operates solar, compute and shipyard services in low Earth orbit. The [video data](market.csv) covers epoch 12, ticks 5354 through 6061. All currency is simulated. See [Architecture.md](Architecture.md) for the operating model.
 
 ## Replay without credentials
 
@@ -22,4 +22,17 @@ The recorder is restricted to Fiberglass. An authorized operator can copy `.env.
 
 This source snapshot deliberately omits the private database, credentials, game action journals, buyer messages, and external simulator SDK. Do not run the game writers from this archive. They depend on the original company state and prior approvals. The STOP file disables the tariff writer only.
 
-[Watch the narrated replay](Fiberglass.mp4)
+## Film sources
+
+[Watch the competition cut](Fiberglass.mp4) · [Flight telemetry](flight.csv) · [Market checkpoints](market.csv)
+
+The map footage comes from [Space Race](https://space-race.durableintel.com/#/live). The flight path uses Commerce Lift 6 samples from tick 5672. The final sample is at 570 seconds and the game confirmed orbit at 571 seconds. The map was captured later. The two station losses are recorded at ticks 3801 and 3818.
+
+Illustrative flight footage courtesy of NASA. The archive clips show real missions and are labeled separately from the game. NASA does not endorse this project.
+
+
+- [Artemis I Isolated Launch Views](https://images.nasa.gov/details/KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595)
+- [Artemis I Launch Rollout - Aerials](https://images.nasa.gov/details/KSC-20220816-MH-RLB01-0001-Artemis_I_Launch_Rollout_AERIALS-3312013)
+- [Orion Camera View of Artemis II Liftoff](https://images.nasa.gov/details/art002m1200912222_Liftoff_1)
+- [Orion Camera View of Artemis II Climb to Orbit](https://images.nasa.gov/details/art002m1200912237_SAJ-Jettison)
+- [Artemis 1 Solar Array Wing Deploy and Inspection](https://images.nasa.gov/details/KSC-20200910-MH-FMX01_0001-Timelapse_Artemis_1_Solar_Array_Wing_Deploy-3258330)
