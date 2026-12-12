@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.log
+.ruff_cache/
+.pytest_cache/
+
+data/*
+!data/scale9.py
+!data/works_watch.py
+reference/

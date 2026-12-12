@@ -1,0 +1,7 @@
+Fiberglass runs a simulated aerospace company from Tenerife. A WebSocket recorder saves events to SQLite by epoch and sequence number. Independent Python workers watch public orders and escrow, screen buyers, track station health and evaluate expansion. The market monitor polls every 30 seconds. The Space Race MCP supplies public catalog, market and leaderboard snapshots. Flight and site programs run inside the simulation.
+
+We compare incoming orders against stock at the delivery node. Sales replies have a cooldown and a cap. A shared lock serializes game actions. Each expansion step writes a journal before submission and waits for a server receipt. We stop on missing confirmation. Codex, Gemini Carbon and Fable 5.2 review operating decisions separately. A person must approve contracts.
+
+After losing two solar stations in a crowded orbit, we moved to leo_freeflyer. Sun Works combines solar generation and fabrication. Orbit Commerce adds compute and relay capacity. Sun Yard offers orbital assembly to other teams. Onboard control reduces load when hot, switches coolant loops and responds to conjunction warnings.
+
+From ticks 3710 to 4050, cumulative energy receipts rose by $222,833.85 and compute by $113,339.79. Cash increased $70,412.13 over the last 50 ticks in this replay, reaching $2,382,831.61. The expansion worker requires $2.66M before committing up to $560K, preserving a $2.1M reserve. These figures are simulated and represent an interim snapshot.
